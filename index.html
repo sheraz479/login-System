@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h3>Login System</h3>
+    <form class="form" onsubmit="return loginCheck()">
+      <div>
+        <input type="text" 
+        id="name"
+        placeholder="Enter your name" 
+        required />
+      </div>
+      <br />
+      <div>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your Gmail"
+          required
+        />
+      </div>
+      <br />
+      <div>
+        <input
+          type="password"
+          id="password"
+          placeholder="Enter your password"
+          required
+        />
+      </div>
+      <br />
+      <button type="submit">Login</button>
+    </form>
+
+    <script src="app.js"></script>
+  </body>
+</html>

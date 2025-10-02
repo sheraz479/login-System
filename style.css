@@ -1,0 +1,27 @@
+body{
+    border: 2px solid black;  
+    height: 250px;
+    width: 300px;
+    margin: auto;
+    margin-top: 50px;
+    font-family: verdana;
+}
+h3{
+    text-align: center;
+    color: red;
+}
+input{
+    margin-left: 60px;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+button{
+   margin-left: 120px;
+   background-color: black;
+   color: white;
+   border-radius: 2px;
+}
+button:hover{
+    font-weight: bolder;
+}
